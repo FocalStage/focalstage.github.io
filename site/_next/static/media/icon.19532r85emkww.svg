@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">FocalStage</title>
+  <rect width="120" height="120" rx="27" fill="#0b1d42"/>
+  <path fill="#fff" d="M22 38 60 16 89 32.8 75 40.9 60 32.2 36 46.1v12.7l17-9.9v16.2l-17 9.8v19.2L22 86Z"/>
+  <path fill="#53dcff" d="M98 37 61 58.4v15L98 52Z"/>
+  <path fill="#277aff" d="M61 58.4 98 67V82L61 73.4Z"/>
+  <path fill="#53dcff" d="M98 67 47 96.5 60 104 98 82Z"/>
+</svg>
